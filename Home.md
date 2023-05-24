@@ -1,1 +1,1 @@
-Welcome to the ECCO-ACCESS wiki!
+The documentation in the Wiki is out of date and is currently being overhauled.
